@@ -1,0 +1,2 @@
+body { font-family: sans-serif; margin: 2rem; }
+.grid { display: flex; flex-wrap: wrap; gap: 8px; max-width: 640px; }

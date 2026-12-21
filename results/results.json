@@ -1,0 +1,81 @@
+{
+  "rtt_ms": 50,
+  "load": [
+    {
+      "client": "1 connection at a time",
+      "keep_alive": "on",
+      "connections": 1,
+      "packets": 72,
+      "ms": 1651
+    },
+    {
+      "client": "1 connection at a time",
+      "keep_alive": "off",
+      "connections": 32,
+      "packets": 320,
+      "ms": 3199
+    },
+    {
+      "client": "6 parallel connections",
+      "keep_alive": "on",
+      "connections": 6,
+      "packets": 112,
+      "ms": 383
+    },
+    {
+      "client": "6 parallel connections",
+      "keep_alive": "off",
+      "connections": 32,
+      "packets": 321,
+      "ms": 681
+    },
+    {
+      "client": "Google Chrome (headless)",
+      "keep_alive": "on",
+      "connections": 6,
+      "packets": 120,
+      "ms": 520
+    },
+    {
+      "client": "Google Chrome (headless)",
+      "keep_alive": "off",
+      "connections": 33,
+      "packets": 330,
+      "ms": 740
+    }
+  ],
+  "ab": [
+    {
+      "path": "/",
+      "keep_alive": "off",
+      "rps": 95.94,
+      "ms_per_request": 104.232,
+      "failed": 0,
+      "kept_alive": 0
+    },
+    {
+      "path": "/",
+      "keep_alive": "on",
+      "rps": 180.19,
+      "ms_per_request": 55.496,
+      "failed": 0,
+      "kept_alive": 300
+    },
+    {
+      "path": "/images/img01.png",
+      "keep_alive": "off",
+      "rps": 96.02,
+      "ms_per_request": 104.148,
+      "failed": 0,
+      "kept_alive": 0
+    },
+    {
+      "path": "/images/img01.png",
+      "keep_alive": "on",
+      "rps": 179.94,
+      "ms_per_request": 55.574,
+      "failed": 0,
+      "kept_alive": 300
+    }
+  ]
+}

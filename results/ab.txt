@@ -1,0 +1,180 @@
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        TinyServer/1.0
+Server Hostname:        127.0.0.1
+Server Port:            8080
+
+Document Path:          /
+Document Length:        2405 bytes
+
+Concurrency Level:      10
+Time taken for tests:   3.127 seconds
+Complete requests:      300
+Failed requests:        0
+Total transferred:      769800 bytes
+HTML transferred:       721500 bytes
+Requests per second:    95.94 [#/sec] (mean)
+Time per request:       104.232 [ms] (mean)
+Time per request:       10.423 [ms] (mean, across all concurrent requests)
+Transfer rate:          240.41 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:       50   50   0.0     50      50
+Processing:    50   51   0.4     51      53
+Waiting:       50   51   0.4     51      53
+Total:        100  101   0.4    101     103
+
+Percentage of the requests served within a certain time (ms)
+  50%    101
+  66%    101
+  75%    101
+  80%    101
+  90%    102
+  95%    102
+  98%    102
+  99%    102
+ 100%    103 (longest request)
+
+
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        TinyServer/1.0
+Server Hostname:        127.0.0.1
+Server Port:            8080
+
+Document Path:          /
+Document Length:        2405 bytes
+
+Concurrency Level:      10
+Time taken for tests:   1.665 seconds
+Complete requests:      300
+Failed requests:        0
+Keep-Alive requests:    300
+Total transferred:      778200 bytes
+HTML transferred:       721500 bytes
+Requests per second:    180.19 [#/sec] (mean)
+Time per request:       55.496 [ms] (mean)
+Time per request:       5.550 [ms] (mean, across all concurrent requests)
+Transfer rate:          456.47 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    2   9.0      0      50
+Processing:    50   50   0.3     50      52
+Waiting:       50   50   0.3     50      52
+Total:         50   52   9.2     50     102
+
+Percentage of the requests served within a certain time (ms)
+  50%     50
+  66%     50
+  75%     51
+  80%     51
+  90%     51
+  95%     51
+  98%    102
+  99%    102
+ 100%    102 (longest request)
+
+
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        TinyServer/1.0
+Server Hostname:        127.0.0.1
+Server Port:            8080
+
+Document Path:          /images/img01.png
+Document Length:        23389 bytes
+
+Concurrency Level:      10
+Time taken for tests:   3.124 seconds
+Complete requests:      300
+Failed requests:        0
+Total transferred:      7060800 bytes
+HTML transferred:       7016700 bytes
+Requests per second:    96.02 [#/sec] (mean)
+Time per request:       104.148 [ms] (mean)
+Time per request:       10.415 [ms] (mean, across all concurrent requests)
+Transfer rate:          2206.89 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:       50   50   0.0     50      50
+Processing:    50   51   0.4     51      53
+Waiting:       50   51   0.4     51      52
+Total:        100  101   0.4    101     103
+
+Percentage of the requests served within a certain time (ms)
+  50%    101
+  66%    101
+  75%    101
+  80%    101
+  90%    101
+  95%    102
+  98%    102
+  99%    102
+ 100%    103 (longest request)
+
+
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+
+
+Server Software:        TinyServer/1.0
+Server Hostname:        127.0.0.1
+Server Port:            8080
+
+Document Path:          /images/img01.png
+Document Length:        23389 bytes
+
+Concurrency Level:      10
+Time taken for tests:   1.667 seconds
+Complete requests:      300
+Failed requests:        0
+Keep-Alive requests:    300
+Total transferred:      7069200 bytes
+HTML transferred:       7016700 bytes
+Requests per second:    179.94 [#/sec] (mean)
+Time per request:       55.574 [ms] (mean)
+Time per request:       5.557 [ms] (mean, across all concurrent requests)
+Transfer rate:          4140.77 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    2   9.0      0      50
+Processing:    50   51   0.4     50      52
+Waiting:       50   51   0.4     50      52
+Total:         50   52   9.2     50     102
+ERROR: The median and mean for the processing time are more than twice the standard
+       deviation apart. These results are NOT reliable.
+ERROR: The median and mean for the waiting time are more than twice the standard
+       deviation apart. These results are NOT reliable.
+
+Percentage of the requests served within a certain time (ms)
+  50%     50
+  66%     51
+  75%     51
+  80%     51
+  90%     51
+  95%     51
+  98%    102
+  99%    102
+ 100%    102 (longest request)

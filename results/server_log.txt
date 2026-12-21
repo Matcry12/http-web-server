@@ -1,0 +1,14 @@
+Serving www on http://127.0.0.1:8080 (keep-alive on)
+[conn 1] opened from port 55560
+[conn 1] #1 GET '/' -> 200
+[conn 1] #2 GET '/style.css' -> 200
+[conn 1] closed after 2 request(s)
+[conn 2] opened from port 55574
+[conn 2] #1 HEAD '/' -> 200
+[conn 2] closed after 1 request(s)
+[conn 3] opened from port 55584
+[conn 3] #1 GET '/missing.html' -> 404
+[conn 3] closed after 1 request(s)
+[conn 4] opened from port 55594
+[conn 4] 400 unsupported method
+[conn 4] closed after 0 request(s)
