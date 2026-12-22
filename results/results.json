@@ -6,74 +6,74 @@
       "keep_alive": "on",
       "connections": 1,
       "packets": 72,
-      "ms": 1651
+      "ms": 1653
     },
     {
       "client": "1 connection at a time",
       "keep_alive": "off",
       "connections": 32,
       "packets": 320,
-      "ms": 3199
+      "ms": 3228
     },
     {
       "client": "6 parallel connections",
       "keep_alive": "on",
       "connections": 6,
-      "packets": 112,
-      "ms": 383
+      "packets": 113,
+      "ms": 382
     },
     {
       "client": "6 parallel connections",
       "keep_alive": "off",
       "connections": 32,
-      "packets": 321,
-      "ms": 681
+      "packets": 323,
+      "ms": 704
     },
     {
       "client": "Google Chrome (headless)",
       "keep_alive": "on",
       "connections": 6,
       "packets": 120,
-      "ms": 520
+      "ms": 446
     },
     {
       "client": "Google Chrome (headless)",
       "keep_alive": "off",
       "connections": 33,
-      "packets": 330,
-      "ms": 740
+      "packets": 331,
+      "ms": 743
     }
   ],
   "ab": [
     {
       "path": "/",
       "keep_alive": "off",
-      "rps": 95.94,
-      "ms_per_request": 104.232,
+      "rps": 96.03,
+      "ms_per_request": 104.135,
       "failed": 0,
       "kept_alive": 0
     },
     {
       "path": "/",
       "keep_alive": "on",
-      "rps": 180.19,
-      "ms_per_request": 55.496,
+      "rps": 180.36,
+      "ms_per_request": 55.445,
       "failed": 0,
       "kept_alive": 300
     },
     {
       "path": "/images/img01.png",
       "keep_alive": "off",
-      "rps": 96.02,
-      "ms_per_request": 104.148,
+      "rps": 96.1,
+      "ms_per_request": 104.055,
       "failed": 0,
       "kept_alive": 0
     },
     {
       "path": "/images/img01.png",
       "keep_alive": "on",
-      "rps": 179.94,
-      "ms_per_request": 55.574,
+      "rps": 180.3,
+      "ms_per_request": 55.464,
       "failed": 0,
       "kept_alive": 300
     }

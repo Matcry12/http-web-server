@@ -1,6 +1,6 @@
 # HTTP web server from TCP sockets
 
-Static-file server in plain Python: GET/HEAD, 200/400/404, keep-alive. **Read [report.pdf](report.pdf) first.**
+Static-file server in plain Python: GET/HEAD, 200/400/404, keep-alive. **Read [explain.pdf](explain.pdf) first (code and steps), then [report.pdf](report.pdf) (results).**
 
 ```bash
 python3 server.py                       # http://127.0.0.1:8080  (--no-keep-alive to disable)
@@ -16,4 +16,5 @@ python3 make_report.py                  # rebuild report.pdf
 | `make_site.py`, `www/` | test page with 30 images |
 | `tests/` | black-box tests |
 | `experiment.py`, `results/` | measurements, curl logs, `.pcap` files for Wireshark |
-| `make_report.py`, `report.pdf` | report |
+| `make_report.py`, `report.pdf` | full report: results and diagrams |
+| `make_explain.py`, `explain.pdf` | step-by-step explanation of the code and of tasks 4 to 7 |

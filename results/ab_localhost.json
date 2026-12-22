@@ -1,0 +1,9 @@
+{
+  "note": "ab -n 1000 -c 10, run by hand on 2026-12-22, server on 127.0.0.1 with no added delay",
+  "runs": [
+    {"path": "/",                 "keep_alive": "off", "rps": 4638.43, "ms_per_request": 2.156, "failed": 0, "kept_alive": 0},
+    {"path": "/",                 "keep_alive": "on",  "rps": 7525.64, "ms_per_request": 1.329, "failed": 0, "kept_alive": 1000},
+    {"path": "/images/img01.png", "keep_alive": "off", "rps": 4404.01, "ms_per_request": 2.271, "failed": 0, "kept_alive": 0},
+    {"path": "/images/img01.png", "keep_alive": "on",  "rps": 5858.27, "ms_per_request": 1.707, "failed": 0, "kept_alive": 1000}
+  ]
+}

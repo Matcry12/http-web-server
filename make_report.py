@@ -157,7 +157,7 @@ and load time from <b>{seq_off['ms']} ms to {seq_on['ms']} ms</b> (RTT = {rtt} m
 {table(["Code", "Meaning", "When this server sends it"], [
     ["200 OK", "success", "file found"],
     ["400 Bad Request", "server cannot understand the request",
-     "bad request line or header, missing Host in HTTP/1.1, unsupported method/version, headers over 8 KB, bad Content-Length"],
+     "bad request line or header, missing Host in HTTP/1.1, unsupported method/version, a line over 8 KB, over 100 headers, bad Content-Length"],
     ["404 Not Found", "no such resource", "file missing, or path tries to leave the web folder (/../)"]])}
 <p>Other common codes (not implemented): 301 moved, 304 not modified, 403 forbidden, 500 server error, 501 not implemented.
 Strictly, RFC 9110 suggests 501 for an unknown method; the assignment limits us to 200/400/404, so we answer 400.</p>

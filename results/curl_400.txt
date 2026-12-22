@@ -9,12 +9,12 @@ $ curl -v -X DELETE http://127.0.0.1:8080/
 > 
 * Request completely sent off
 < HTTP/1.1 400 Bad Request
-< Date: Mon, 21 Dec 2026 10:00:58 GMT
+< Date: Mon, 21 Dec 2026 10:21:37 GMT
 < Server: TinyServer/1.0
-< Content-Type: text/html; charset=utf-8
-< Content-Length: 25
+< Content-Type: text/html
+< Content-Length: 24
 < Connection: close
 < 
-{ [25 bytes data]
+{ [24 bytes data]
 * shutting down connection #0
 <h1>400 Bad Request</h1>

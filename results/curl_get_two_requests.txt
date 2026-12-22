@@ -9,9 +9,9 @@ $ curl -v -o /dev/null -o /dev/null http://127.0.0.1:8080/ http://127.0.0.1:8080
 > 
 * Request completely sent off
 < HTTP/1.1 200 OK
-< Date: Mon, 21 Dec 2026 10:00:58 GMT
+< Date: Mon, 21 Dec 2026 10:21:37 GMT
 < Server: TinyServer/1.0
-< Content-Type: text/html; charset=utf-8
+< Content-Type: text/html
 < Content-Length: 2405
 < Connection: keep-alive
 < Keep-Alive: timeout=5
@@ -26,7 +26,7 @@ $ curl -v -o /dev/null -o /dev/null http://127.0.0.1:8080/ http://127.0.0.1:8080
 > 
 * Request completely sent off
 < HTTP/1.1 200 OK
-< Date: Mon, 21 Dec 2026 10:00:58 GMT
+< Date: Mon, 21 Dec 2026 10:21:37 GMT
 < Server: TinyServer/1.0
 < Content-Type: text/css
 < Content-Length: 118

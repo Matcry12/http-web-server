@@ -157,6 +157,11 @@ def main():
     sh(["ip", "link", "set", "lo", "up"])
     with Server(True, os.path.join(OUT, "server_log.txt")):
         curl_logs()
+    with Server(False):
+        curl = ["curl", "-v", "-o", "/dev/null", "-o", "/dev/null", URL + "/", URL + "/style.css"]
+        r = subprocess.run([curl[0], "--noproxy", "*", "-sS"] + curl[1:], capture_output=True, text=True)
+        with open(os.path.join(OUT, "curl_keepalive_off.txt"), "w") as f:
+            f.write("$ " + " ".join(curl) + "\n" + r.stderr)
     sh(["tc", "qdisc", "add", "dev", "lo", "root", "netem", "delay", f"{RTT_MS // 2}ms"])
 
     results = {"rtt_ms": RTT_MS, "load": [], "ab": []}
